@@ -1,14 +1,16 @@
 name: anthracosis_quant
 channels:
-- anaconda
 - conda-forge
+- nodefaults
 dependencies:
-- scikit-image=0.25.0
-- openslide=4.0.0
-- opencv=4.11.0
-- pip=25.0.1
-- pandoc=3.9.0.2
-- r-base=4.5.1
-- pip:
-    - openslide-python==1.4.1
-    - imagecodecs==2026.3.6
+- python=3.12
+- scikit-image=0.25
+- openslide=4.0
+- openslide-python=1.4
+- opencv=4.11
+- imagecodecs
+- pandoc
+- r-base=4.5
+- r-rmarkdown
+- r-knitr
+
